@@ -1,0 +1,30 @@
+body{
+    margin:0;
+    font-family: Arial;
+    background-color: #79A3C3;
+}
+.container{
+    display: flex;
+}
+.left{
+    width: 30%;
+    background-color: #3A2119;
+    color: #79A3C3;
+    padding: 20px;
+}
+.right{
+    width: 70%;
+    padding: 30px;
+    color: #3A2119;
+}
+img{
+    width: 150px;
+    height:150px;
+    border-radius: 50%;
+}
+h1{
+    color: white;
+}
+h2{
+    color: white;
+}
